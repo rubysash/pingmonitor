@@ -31,7 +31,7 @@ After that, just double-click **`start.bat`** to launch.
 
 ```bat
 @echo off
-cmd /c Scripts\activate && python main.py
+start cmd /c "Scripts\activate && python main.py"
 ```
 
 > **Linux / Mac note:** Raw ICMP requires elevated privileges for the lowest latency mode.
@@ -48,5 +48,6 @@ cmd /c Scripts\activate && python main.py
 4. Click a column header to sort. Click again to reverse.
 5. Click **Export CSV** at any time to save a snapshot.
 6. Click **Stop** to pause. Click **Clear** to reset everything.
+
 
 You can paste additional hosts and click **Start** again while monitoring is active — new hosts are added without resetting existing ones.
