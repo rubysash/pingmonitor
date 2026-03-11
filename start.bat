@@ -1,2 +1,3 @@
 @echo off
-cmd /c Scripts\activate && python main.py
+
+start cmd /c "Scripts\activate && python main.py"
